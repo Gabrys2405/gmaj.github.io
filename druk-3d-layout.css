@@ -1,0 +1,33 @@
+/* Original Gmajtech stylesheet provides typography, colours and page elements.
+   These rules only position the added pieces. */
+.home-page .hero.hero-without-portrait{grid-template-columns:1fr;min-height:0}
+.print-page .print-nav{display:flex;flex-wrap:wrap;gap:12px 26px;margin-block:0;padding-block:22px;border-bottom:1px solid var(--line)}
+.print-nav a[aria-current]{color:var(--ink);font-weight:700}
+.print-page .project-list{padding-top:32px}
+.print-page .print-categories{padding-top:0}
+.print-page .print-categories .project-grid{margin-top:0}
+.print-page .listing-image.heart-cover{background:#e8e7e2}
+.print-page .listing-image.heart-cover img{object-fit:contain}
+.print-page .detail-hero-image.heart-cover{background:#e8e7e2}
+.print-page .heart-cover img{object-fit:contain}
+.print-page .heart-gallery .gallery-image img{background:#e8e7e2;object-fit:contain}
+.print-page .product-actions{margin-top:24px}
+@media(min-width:761px){.print-page .print-categories .project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* The home page uses the original palette, type and link treatments. */
+.home-page .hero.hero-without-portrait{padding-bottom:36px}
+.home-page .hero-without-portrait h1{margin-bottom:20px}
+.home-page .hero-without-portrait .hero-role{margin-bottom:0}
+.home-entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.home-entry{min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(24px,4.1vw,48px);border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;transition:border-color .15s,background .15s}
+.home-entry:hover,.home-entry:focus-visible{border-color:var(--blue)}
+.home-entry h2,.home-contact h2{color:var(--ink);font-weight:600;letter-spacing:-.043em;font-size:clamp(26px,3.55vw,47px);line-height:1.13;margin:0 0 14px}
+.home-entry p{font-size:16px;line-height:1.65;color:var(--muted);margin:0 0 22px}
+.home-entry .project-cta{margin-top:auto;font-size:15px}
+.home-contact{display:flex;align-items:center;justify-content:space-between;gap:22px;padding-block:38px;margin-block:35px 52px;border-top:1px solid var(--line)}
+.home-contact h2{font-size:clamp(21px,2.4vw,32px);margin:0}
+.home-contact .button{flex:none}
+@media(max-width:680px){.home-entries{grid-template-columns:1fr;gap:16px}.home-contact{align-items:flex-start;flex-direction:column}.home-page .hero.hero-without-portrait{padding-bottom:26px}}
+
+.print-page .print-nav.heart-colours{padding-block:0 16px;border:0}
+.white-photo-note{font-size:.875rem;color:var(--muted);margin:10px 0 0}
